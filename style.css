@@ -1,0 +1,40 @@
+img {
+  width: 200px;
+  height: 300px;
+}
+
+h2 {
+  text-decoration: underline;
+}
+header {
+  text-align: left;
+}
+
+.Fotka-životopis {
+  text-align: center;
+}
+
+header {
+  text-align: center;
+}
+
+h3 {
+  text-align: center;
+}
+.zájmy {
+  text-align: center;
+}
+
+.Kontakt {
+  background-color: antiquewhite;
+  text-align: center;
+}
+
+.Dovednosti {
+  background-color: rgb(236, 202, 158);
+  text-align: center;
+}
+
+.recepční {
+  text-align: center;
+}
